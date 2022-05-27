@@ -1,0 +1,18 @@
+Ukraine court decisions: licence and sources
+
+1. Decision texts and register metadata
+   Source: Unified State Register of Court Decisions (Єдиний державний реєстр судових рішень),
+   open data set published by the State Judicial Administration of Ukraine
+   (Державна судова адміністрація України) on data.gov.ua and od.reyestr.court.gov.ua.
+   Licence of the open data set: Creative Commons Attribution (CC BY),
+   http://www.opendefinition.org/licenses/cc-by
+   Attribution: "Державна судова адміністрація України, Єдиний державний реєстр судових рішень".
+
+2. Court decisions as official documents
+   Court decisions are official documents of the State and are not objects of copyright
+   (Law of Ukraine "On Copyright and Related Rights", art. 10, official documents of
+   state bodies). Access is governed by the Law of Ukraine "On Access to Court Decisions".
+
+3. Lexifina work
+   Selection, folder structure, front matter, README and STRUCTURE.md added by Lexifina
+   are released under CC0 1.0 Universal.
